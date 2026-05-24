@@ -12,7 +12,7 @@ This is an end-to-end E-Commerce Sales Analytics project designed to track busin
 ---
 
 ##  Key Features
-* **End-to-End Data Pipeline:** Showcases a complete real-world analytics workflow (**SQL Extraction ➡️ Python Cleaning ➡️ Power BI Visuals**).
+* **End-to-End Data Pipeline:** Showcases a complete real-world analytics workflow (**SQL Extraction  Python Cleaning  Power BI Visuals**).
 * **Dynamic KPI Tracking:** Real-time monitoring of critical business metrics including Total Revenue, Profit Margins, Order Volume, and Average Order Value (AOV).
 * **Advanced DAX Modeling:** Implemented time-intelligence functions to analyze Month-over-Month (MoM) and Year-over-Year (YoY) sales performance.
 * **Interactive Visualizations:** Interactive filtering across top-performing product categories, customer demographics, and regional distribution.
